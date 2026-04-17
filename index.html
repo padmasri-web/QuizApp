@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Quiz</title>
+  <style>
+
+    body {
+      font-family: Arial;
+      text-align: center;
+     /* background: linear-gradient(135deg, #667eea, #764ba2); */
+     background-color: rgb(171, 215, 254);
+    }
+
+    .quiz-box {
+      background: white;
+      padding: 20px;
+      width: 400px;
+      margin: 50px auto;
+      border-radius: 10px;
+      background-color: aliceblue;
+    }
+
+    button {
+      margin: 10px;
+      padding: 10px;
+      width: 80%;
+      cursor: pointer;
+    }
+
+    .correct {
+      background-color: green;
+      color: white;
+    }
+
+    .wrong {
+      background-color: red;
+      color: white;
+    }
+
+    #timer {
+      font-weight: bold;
+      color: red;
+    }
+  </style>
+</head>
+<body>
+
+<div class="quiz-box">
+  <h3 id="timer">Time: 10</h3>
+  <h2 id="question"></h2>
+  <div id="options"></div>
+  <button id="nextBtn">Next</button>
+  <button id="restartBtn" style="display:none;">Restart Quiz</button>
+  <h3 id="score"></h3>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
